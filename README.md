@@ -34,7 +34,7 @@
 
 ### 🛡️ About Me
 
-> Cybersecurity Engineer with **1+ year of hands-on experience**, including supporting a **banking client in a 24×7 SOC environment** at **TechOwl InfoSec**. Focused on SOC operations, SIEM engineering, threat detection, and security automation.
+> Cybersecurity Engineer with **2+ year of hands-on experience**, including supporting a **banking client in a 24×7 SOC environment** at **TechOwl InfoSec**. Focused on SOC operations, SIEM engineering, threat detection, and security automation.
 
 I work at the intersection of **detection engineering, incident response, and automation** — turning noisy alerts into high-fidelity, explainable, and actionable security outcomes. My approach is practical, evidence-driven, and aligned to **MITRE ATT&CK**.
 
